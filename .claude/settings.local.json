@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"/c/Nancy/ClaudeCodeProjects/liftingdiary\" log --oneline)",
+      "Bash(git -C \"/c/Nancy/ClaudeCodeProjects/liftingdiary\" diff --name-only)",
+      "Bash(npm install:*)"
+    ]
+  },
+  "outputStyle": "default"
+}
